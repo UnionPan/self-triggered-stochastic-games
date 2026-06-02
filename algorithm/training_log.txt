@@ -1,0 +1,8 @@
+usage: main.py [-h] [--x0 X0] [--T_horizon T_HORIZON] [--num_iters NUM_ITERS]
+               [--inner_iters INNER_ITERS] [--batch_size BATCH_SIZE]
+               [--grid_samples GRID_SAMPLES] [--hidden_dim HIDDEN_DIM]
+               [--eta ETA] [--lr_leader LR_LEADER] [--lr_follower LR_FOLLOWER]
+               [--dt DT] [--verbose_inner] [--save_checkpoints]
+               [--save_freq SAVE_FREQ] [--seed SEED] [--cuda]
+               [--output_dir OUTPUT_DIR] [--show_plots]
+main.py: error: unrecognized arguments:        

@@ -1,0 +1,40 @@
+# Tool / editor folders
+.claude/
+.idea/
+.vscode/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Trained model checkpoints (excluded per pack scope)
+*.pt
+*.zip
+*.ckpt
+
+# LaTeX build artifacts (keep source: .tex, .bib, .cls, .bst)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+
+# Compiled paper PDF (excluded per pack scope)
+ifacconf.pdf

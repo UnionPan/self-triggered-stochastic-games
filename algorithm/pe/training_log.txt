@@ -1,0 +1,53 @@
+Using device: cuda
+
+======================================================================
+TRAINING PURSUER WITH VANILLA POLICY GRADIENT (REINFORCE)
+======================================================================
+Leader: Evader with periodic T2=1.0 (LQ-Nash control)
+Follower: Pursuer learning (T1, u1) to maximize return
+
+Sampling first episode...
+  t=0.00, tau=0.871, sigma1=0.871, sigma2=0.973
+  t=0.87, tau=0.101, sigma1=0.667, sigma2=0.101
+  t=0.97, tau=0.566, sigma1=0.566, sigma2=1.000
+  t=1.54, tau=0.434, sigma1=0.540, sigma2=0.434
+  t=1.97, tau=0.106, sigma1=0.106, sigma2=1.000
+First episode done: return=-19451.5, caught=False
+Iter   0: return=-19926.2, cost=19494.0, dist=86.44, catch=0.00, trigs=17.6, ||u1||=0.57, T1=0.615
+Iter   1: return=-17535.5, cost=17131.5, dist=80.79, catch=0.00, trigs=17.6, ||u1||=0.58, T1=0.617
+Iter   2: return=-12016.3, cost=11714.8, dist=62.33, catch=0.05, trigs=16.9, ||u1||=0.60, T1=0.619
+Iter   3: return=-20427.1, cost=19997.7, dist=85.87, catch=0.00, trigs=16.8, ||u1||=0.61, T1=0.620
+Iter   4: return=-12202.8, cost=11894.3, dist=63.73, catch=0.05, trigs=17.2, ||u1||=0.63, T1=0.620
+Iter   5: return=-21989.8, cost=21551.4, dist=87.68, catch=0.00, trigs=16.6, ||u1||=0.64, T1=0.620
+Iter   6: return=-17199.9, cost=16823.4, dist=77.30, catch=0.05, trigs=15.9, ||u1||=0.65, T1=0.621
+Iter   7: return=-17234.7, cost=16869.4, dist=75.09, catch=0.05, trigs=16.2, ||u1||=0.66, T1=0.621
+Iter   8: return=-19407.6, cost=19001.3, dist=81.26, catch=0.00, trigs=16.9, ||u1||=0.67, T1=0.622
+Iter   9: return=-18483.6, cost=18083.1, dist=80.10, catch=0.00, trigs=16.6, ||u1||=0.67, T1=0.621
+Iter  10: return=-19098.8, cost=18707.1, dist=78.33, catch=0.00, trigs=17.4, ||u1||=0.67, T1=0.622
+Iter  11: return=-15595.9, cost=15222.0, dist=74.77, catch=0.00, trigs=17.2, ||u1||=0.67, T1=0.622
+Iter  12: return=-12194.3, cost=11865.8, dist=65.71, catch=0.00, trigs=16.8, ||u1||=0.67, T1=0.623
+Iter  13: return=-13625.9, cost=13292.6, dist=66.66, catch=0.00, trigs=17.6, ||u1||=0.67, T1=0.624
+Iter  14: return=-16781.9, cost=16406.7, dist=75.04, catch=0.00, trigs=17.0, ||u1||=0.68, T1=0.625
+Iter  15: return=-18451.8, cost=18064.9, dist=77.38, catch=0.00, trigs=16.6, ||u1||=0.68, T1=0.626
+Iter  16: return=-17641.3, cost=17264.1, dist=75.43, catch=0.00, trigs=16.6, ||u1||=0.69, T1=0.627
+Iter  17: return=-16765.6, cost=16372.0, dist=78.72, catch=0.00, trigs=16.6, ||u1||=0.69, T1=0.628
+Iter  18: return=-15749.3, cost=15389.9, dist=71.88, catch=0.00, trigs=16.6, ||u1||=0.69, T1=0.629
+Iter  19: return=-19210.7, cost=18816.3, dist=78.86, catch=0.00, trigs=16.7, ||u1||=0.69, T1=0.630
+Iter  20: return=-15799.3, cost=15431.2, dist=73.61, catch=0.00, trigs=16.9, ||u1||=0.69, T1=0.631
+Iter  21: return=-19649.3, cost=19255.7, dist=80.73, catch=0.05, trigs=15.8, ||u1||=0.68, T1=0.631
+Iter  22: return=-19171.5, cost=18750.5, dist=84.22, catch=0.00, trigs=15.9, ||u1||=0.68, T1=0.631
+Iter  23: return=-13053.0, cost=12765.6, dist=61.50, catch=0.10, trigs=14.9, ||u1||=0.67, T1=0.632
+Iter  24: return=-19376.4, cost=18996.0, dist=78.10, catch=0.05, trigs=15.5, ||u1||=0.66, T1=0.633
+Iter  25: return=-16956.6, cost=16598.9, dist=71.53, catch=0.00, trigs=16.6, ||u1||=0.66, T1=0.633
+Iter  26: return=-12900.5, cost=12570.7, dist=65.98, catch=0.00, trigs=17.0, ||u1||=0.65, T1=0.635
+Iter  27: return=-13397.8, cost=13103.9, dist=62.81, catch=0.10, trigs=14.8, ||u1||=0.64, T1=0.637
+Iter  28: return=-14660.0, cost=14308.0, dist=70.40, catch=0.00, trigs=16.3, ||u1||=0.64, T1=0.639
+Iter  29: return=-18899.8, cost=18518.1, dist=76.35, catch=0.00, trigs=16.3, ||u1||=0.63, T1=0.641
+Iter  30: return=-17820.9, cost=17453.3, dist=73.52, catch=0.00, trigs=16.4, ||u1||=0.63, T1=0.644
+Iter  31: return=-16449.3, cost=16099.5, dist=69.94, catch=0.00, trigs=16.6, ||u1||=0.62, T1=0.646
+Iter  32: return=-22861.3, cost=22417.8, dist=88.69, catch=0.00, trigs=15.7, ||u1||=0.62, T1=0.648
+Iter  33: return=-10136.7, cost=9898.3, dist=47.67, catch=0.00, trigs=17.8, ||u1||=0.61, T1=0.650
+Iter  34: return=-12509.4, cost=12199.5, dist=61.99, catch=0.00, trigs=17.1, ||u1||=0.61, T1=0.652
+Iter  35: return=-13838.1, cost=13505.5, dist=66.52, catch=0.00, trigs=16.2, ||u1||=0.60, T1=0.653
+Iter  36: return=-10859.6, cost=10588.1, dist=54.30, catch=0.00, trigs=16.8, ||u1||=0.59, T1=0.655
+Iter  37: return=-10308.0, cost=10032.9, dist=55.03, catch=0.00, trigs=16.6, ||u1||=0.58, T1=0.657
